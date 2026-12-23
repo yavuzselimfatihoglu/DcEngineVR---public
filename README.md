@@ -49,6 +49,63 @@ A workshop laid out with four motor stations — a standard DC motor, a set of s
 The nine components follow the panel numbering: frame (housing), stator, rotor (armature), armature windings, commutator, brushes, shaft, bearings, and end covers. A cut-away motor hangs from the ceiling on two high-voltage cables; connecting both cables and pressing the panel button spins the rotor.
 
 ---
+### 3. Battery Replacement VR
+
+A VR training scene that teaches learners how to replace an electric vehicle's high-voltage battery step by step. The learner puts on personal protective equipment, raises the vehicle, removes the battery, measures cell temperatures with a thermal camera, evaluates the recorded data, and installs a replacement battery.
+
+#### Requirements
+
+- Unity **6000.6.6f1** (Unity 6.6)
+- Universal Render Pipeline 17.6
+- XR Interaction Toolkit 3.6.1, XR Hands 1.10, OpenXR 1.18, Input System 1.20
+- An OpenXR-compatible VR headset (e.g. Meta Quest Link), or the XR Interaction Simulator for headset-free testing
+
+#### Setup
+
+1. Clone the repository and open it from Unity Hub using version **6000.6.6f1**.
+2. On the first launch, wait for the packages to download and the project to compile.
+3. Open the `Assets/Scenes/Atölye.unity` scene and press Play.
+
+If no headset is connected, the XR Interaction Simulator in the scene becomes active. Both hands start in an open position and are controlled using the mouse and keyboard.
+
+#### Scenes
+
+| Scene | Description |
+|---|---|
+| `Assets/Scenes/Atölye.unity` | Main training scene |
+| `Assets/Scenes/Atölye_DcEngine.unity` | Copy imported into the main DcEngineVR project (glTF content converted to local assets; layers moved to 10/11) |
+| `Assets/Scenes/Main VR Scene.unity` | XR template scene |
+
+#### Training Flow
+
+The task panel follows the learner in the upper-left corner and guides them through each step.
+
+1. **Protective equipment:** Pick up the coverall, gloves, and safety shoes and pull them towards yourself to put them on. Put on the hard hat in the same way.
+2. **Raise the vehicle:** Use the UP / DOWN buttons on the lift column to raise the vehicle.
+3. **Position the small lift:** Move the scissor lift underneath the battery and raise it.
+4. **Removal:** Disconnect the HV sockets at the front of the battery, use the drill to remove the 13 bolts, then lower the lift to bring the battery down.
+5. **Measurement:** Pick up the thermal camera, record the cell temperatures over three days, and evaluate the results in the results panel.
+6. **Battery replacement:** Place the old battery on the pallet, position the new battery on the lift (it snaps into place automatically), raise it and secure it in position, then reinstall the bolts and reconnect the sockets.
+
+#### Folder Structure
+
+```text
+Assets/
+├── Scripts/            Gameplay logic (dressing, lifts, bolts, sockets, battery replacement)
+│   ├── Battery/        Cell temperature scenarios and thermal colors
+│   └── UI/             Task panel, data entry, and results screens
+├── Prefabs/            Scene and UI prefabs
+├── Scenes/             Scenes
+├── DcEngineImport/     Vehicle, garage, and hand models imported from the main project
+├── PolyHaven/          CC0 workshop models (polyhaven.com)
+└── BR_Baked/           Meshes, materials, and textures converted from glTF
+```
+
+#### DcEngineVR Integration
+
+This scene has been imported into the main DcEngineVR project under `Assets/BatteryReplacement/` and is opened from the **Battery Replacement** card in the main menu. The required tags and layers are added automatically in the main project by the `BatteryReplacementSetup` editor script.
+
+---
 
 ## Requirements
 
