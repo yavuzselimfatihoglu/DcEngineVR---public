@@ -175,7 +175,7 @@ Three scenes are in the build, in this order:
 | 0 | `Assets/MENU.unity` | Hub / module selection |
 | 1 | `Assets/BasicScene.unity` | DC motor module |
 | 2 | `Assets/proje/Scenes/Araba.unity` | EV high-voltage module |
-
+| 3 | `Assets/Scenes/Atölye_DcEngine.unity` | Battery Replacement |
 Menu navigation depends on this order, so keep it if you add scenes.
 
 ### Building for a standalone headset
