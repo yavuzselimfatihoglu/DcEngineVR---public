@@ -53,6 +53,24 @@ The nine components follow the panel numbering: frame (housing), stator, rotor (
 
 A VR training scene that teaches learners how to replace an electric vehicle's high-voltage battery step by step. The learner puts on personal protective equipment, raises the vehicle, removes the battery, measures cell temperatures with a thermal camera, evaluates the recorded data, and installs a replacement battery.
 
+When the simulation starts, the user sees the "Electric Vehicle Battery Replacement Simulation" welcome screen. On this screen, there are two
+options: Training Mode and Assessment Mode.
+There is an important difference between how these two modes work.
+Training Mode
+In Training Mode, before each task, a voice instruction explains what the
+user needs to do. After the voice explanation, the task appears on the
+task panel on the screen. Also, the object or area that the user needs to
+interact with is highlighted visually.
+When the user completes the task correctly, that step is marked as
+finished on the task panel, and the system moves on to the next task.
+Assessment Mode
+In Assessment Mode, voice explanations and the tutorial task panel are
+not used. The user is expected to apply what they learned using their
+own knowledge.
+The system runs in the background and tracks the user's movements
+and step order. If the user breaks any safety rule or skips a procedure
+step, the system records the error and deducts penalty points from the
+score.
 #### Requirements
 
 - Unity **6000.6.6f1** (Unity 6.6)
