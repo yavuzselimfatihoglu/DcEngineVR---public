@@ -91,8 +91,7 @@ If no headset is connected, the XR Interaction Simulator in the scene becomes ac
 | Scene | Description |
 |---|---|
 | `Assets/Scenes/Atölye.unity` | Main training scene |
-| `Assets/Scenes/Atölye_DcEngine.unity` | Copy imported into the main DcEngineVR project (glTF content converted to local assets; layers moved to 10/11) |
-| `Assets/BatteryReplacement/Atölye_DcEngine.unity` | Battery Replacement |
+| `Assets/Scenes/Atölye_DcEngine.unity` | Battery Replacement |
 | `Assets/Scenes/Main VR Scene.unity` | XR template scene |
 
 #### Training Flow
