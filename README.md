@@ -278,7 +278,7 @@ Full simulation narratives, written for instructors, live in `Docs/`:
 
 - `1) EV High-Voltage De-energization & Insulation Test.md`
 - `2) DC Motor Construction & Operating Principle.md`
-
+- `3) Battery Replacement Document` 
 Each covers the educational purpose, a scene-by-scene walkthrough, learning outcomes, and reflection questions.
 
 ---
