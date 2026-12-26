@@ -286,6 +286,7 @@ Each covers the educational purpose, a scene-by-scene walkthrough, learning outc
 ## Funding
 
 Produced within **AR-VET — Revolutionizing VET: AR Training for Electric Cars**.
+<img width="614" height="175" alt="logolar" src="https://github.com/user-attachments/assets/4ca2bf0a-af94-44dc-b06c-5de26497e7f5" />
 
 Project number `2024-1-TR01-KA220-VET-000256976` · <https://ar-vet.net/>
 
